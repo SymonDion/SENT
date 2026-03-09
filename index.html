@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amazon Style Store</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<h2><span>SENT💲</span> Online Store</h2>
+<nav>
+<a href="index.html">Home</a>
+<a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+<a href="admin.html">Admin</a>
+</nav>
+</header>
+<br>
+<section class="search">
+<input type="text" id="searchInput" placeholder="Search products...">
+</section>
+<section id="categories">
+<button onclick="filterCategory('All')">All</button>
+<button onclick="filterCategory('Electronics')">Electronics</button>
+<button onclick="filterCategory('Clothes')">Clothes</button>
+<button onclick="filterCategory('Accessories')">Accessories</button>
+</section>
+<h1 class="title">Products</h1>
+<div id="productContainer" class="products"></div>
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

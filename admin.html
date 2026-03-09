@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<h1>Admin Panel</h1>
+<h2>Add New Product</h2>
+<input type="text" id="prodName" placeholder="Product Name">
+<input type="number" id="prodPrice" placeholder="Price">
+<input type="text" id="prodCategory" placeholder="Category">
+<input type="text" id="prodImg" placeholder="Image URL">
+<button onclick="addProduct()">Add Product</button>
+<h2>All Products</h2>
+<div id="adminProducts"></div>
+<script src="js/products.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
